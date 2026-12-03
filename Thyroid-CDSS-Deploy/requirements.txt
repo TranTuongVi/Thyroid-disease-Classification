@@ -1,0 +1,16 @@
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch==2.15.0+cpu
+streamlit==1.52.1
+httpx==0.28.1
+pydantic==2.14.4
+python-dotenv==1.2.4
+scikit-learn==1.9.1
+numpy==2.5.5
+scipy==1.18.1
+pandas==2.3.3
+joblib==1.6.0
+shap==0.54.1
+slicer==0.0.8
+chromadb==1.5.9
+sentence-transformers==6.3.0
+langchain-text-splitters==1.2.0

@@ -1,0 +1,96 @@
+{
+  "allhypo_columns": [
+    "age",
+    "sex",
+    "on_thyroxine",
+    "query_on_thyroxine",
+    "on_antithyroid_medication",
+    "sick",
+    "pregnant",
+    "thyroid_surgery",
+    "I131_treatment",
+    "query_hypothyroid",
+    "query_hyperthyroid",
+    "lithium",
+    "goitre",
+    "tumor",
+    "hypopituitary",
+    "psych",
+    "TSH_measured",
+    "TSH",
+    "T3_measured",
+    "T3",
+    "TT4_measured",
+    "TT4",
+    "T4U_measured",
+    "T4U",
+    "FTI_measured",
+    "FTI",
+    "TBG_measured",
+    "TBG",
+    "referral_source",
+    "diagnosis_raw"
+  ],
+  "required_attributes": [
+    "thyroid surgery",
+    "on thyroxine",
+    "TSH",
+    "TT4",
+    "T3",
+    "FTI"
+  ],
+  "auxiliary_attributes": [
+    "T4U"
+  ],
+  "categorical_attributes": [
+    "thyroid surgery",
+    "on thyroxine"
+  ],
+  "continuous_attributes": [
+    "TSH",
+    "TT4",
+    "T3",
+    "T4U",
+    "FTI"
+  ],
+  "attribute_aliases": {
+    "thyroid surgery": "thyroid surgery",
+    "thyroid_surgery": "thyroid surgery",
+    "on thyroxine": "on thyroxine",
+    "on_thyroxine": "on thyroxine",
+    "TSH": "TSH",
+    "TT4": "TT4",
+    "T3": "T3",
+    "T4U": "T4U",
+    "FTI": "FTI"
+  },
+  "boolean_map": {
+    "t": "t",
+    "f": "f",
+    "y": "t",
+    "n": "f",
+    "true": "t",
+    "false": "f",
+    "1": "t",
+    "0": "f"
+  },
+  "missing_tokens": [
+    "?",
+    "",
+    "na",
+    "nan",
+    "none",
+    "null"
+  ],
+  "label_map": {
+    "primary hypothyroid": "primary",
+    "compensated hypothyroid": "compensated",
+    "negative": "negative",
+    "secondary hypothyroid": "out_of_scope"
+  },
+  "in_scope_classes": [
+    "primary",
+    "compensated",
+    "negative"
+  ]
+}

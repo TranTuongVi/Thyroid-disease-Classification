@@ -1,0 +1,104 @@
+{
+  "created_at_utc": "2026-11-28T06:16:51.172376+00:00",
+  "sklearn_version": "1.9.1",
+  "joblib_version": "1.6.0",
+  "random_state": 42,
+  "cv_config": {
+    "n_splits": 5,
+    "n_repeats": 3,
+    "total_folds": 15
+  },
+  "imputer_config": {
+    "type": "KNNMissingImputer",
+    "k": 5,
+    "weights": "distance"
+  },
+  "classes": [
+    "negative",
+    "compensated hypothyroid",
+    "primary hypothyroid"
+  ],
+  "feature_sets": {
+    "TH1": [
+      "age",
+      "T3",
+      "TT4",
+      "T4U",
+      "FTI",
+      "TSH",
+      "sex",
+      "on_thyroxine",
+      "query_on_thyroxine",
+      "on_antithyroid_medication",
+      "sick",
+      "pregnant",
+      "thyroid_surgery",
+      "I131_treatment",
+      "query_hypothyroid",
+      "query_hyperthyroid",
+      "lithium",
+      "goitre",
+      "tumor",
+      "hypopituitary",
+      "psych",
+      "TSH_measured",
+      "T3_measured",
+      "TT4_measured",
+      "T4U_measured"
+    ],
+    "TH2": [
+      "age",
+      "T3",
+      "TT4",
+      "T4U",
+      "FTI",
+      "TSH",
+      "sex",
+      "on_thyroxine",
+      "query_on_thyroxine",
+      "on_antithyroid_medication",
+      "sick",
+      "pregnant",
+      "thyroid_surgery",
+      "I131_treatment",
+      "query_hypothyroid",
+      "query_hyperthyroid",
+      "lithium",
+      "goitre",
+      "tumor",
+      "hypopituitary",
+      "psych"
+    ]
+  },
+  "prep_log": {
+    "rows_raw": {
+      "train": 2800,
+      "test": 972
+    },
+    "secondary_removed": {
+      "train": 2
+    },
+    "age_set_to_nan": {
+      "count": 1,
+      "values": [
+        455.0
+      ]
+    },
+    "dropped_columns": [
+      "TBG",
+      "TBG_measured",
+      "FTI_measured"
+    ],
+    "train_duplicates_removed": 47,
+    "final_rows": {
+      "train": 2751,
+      "test": 972
+    }
+  },
+  "artifacts": {
+    "TH1_hist_gradient_boosting": "th1_hist_gradient_boosting.joblib",
+    "TH1_random_forest": "th1_random_forest.joblib",
+    "TH2_hist_gradient_boosting": "th2_hist_gradient_boosting.joblib",
+    "TH2_random_forest": "th2_random_forest.joblib"
+  }
+}

@@ -1,0 +1,139 @@
+{
+  "ruleset_metadata": {
+    "name": "C5.0 Hypothyroid Ruleset",
+    "origin": "See5 / C5.0: An Informal Tutorial (Ross Quinlan, RuleQuest Research)",
+    "reference_url": "https://www2.cs.uh.edu/~ceick/ai/C5-Tutorial.html#RULESETS",
+    "generation_command": "c5.0 -f hypothyroid -r",
+    "num_rules": 9,
+    "default_class": "negative",
+    "inference_mechanism": {
+      "type": "unordered_ruleset",
+      "voting": "weighted_by_confidence",
+      "tie_breaking": "highest_confidence_class",
+      "fallback": "default_class"
+    },
+    "required_attributes": [
+      "thyroid surgery",
+      "on thyroxine",
+      "TSH",
+      "TT4",
+      "FTI",
+      "T3"
+    ]
+  },
+  "rules": [
+    {
+      "rule_id": 1,
+      "target_class": "primary",
+      "confidence": 0.970,
+      "support": 31,
+      "errors": 0,
+      "lift": 42.7,
+      "conditions": [
+        {"attribute": "thyroid surgery", "operator": "==", "value": "f", "type": "categorical"},
+        {"attribute": "TSH", "operator": ">", "value": 6.0, "type": "continuous"},
+        {"attribute": "TT4", "operator": "<=", "value": 37.0, "type": "continuous"}
+      ]
+    },
+    {
+      "rule_id": 2,
+      "target_class": "primary",
+      "confidence": 0.892,
+      "support": 63,
+      "errors": 6,
+      "lift": 39.3,
+      "conditions": [
+        {"attribute": "TSH", "operator": ">", "value": 6.0, "type": "continuous"},
+        {"attribute": "FTI", "operator": "<=", "value": 65.0, "type": "continuous"}
+      ]
+    },
+    {
+      "rule_id": 3,
+      "target_class": "compensated",
+      "confidence": 0.986,
+      "support": 141,
+      "errors": 1,
+      "lift": 17.7,
+      "conditions": [
+        {"attribute": "on thyroxine", "operator": "==", "value": "f", "type": "categorical"},
+        {"attribute": "thyroid surgery", "operator": "==", "value": "f", "type": "categorical"},
+        {"attribute": "TSH", "operator": ">", "value": 6.0, "type": "continuous"},
+        {"attribute": "TT4", "operator": "<=", "value": 153.0, "type": "continuous"},
+        {"attribute": "FTI", "operator": ">", "value": 65.0, "type": "continuous"}
+      ]
+    },
+    {
+      "rule_id": 4,
+      "target_class": "compensated",
+      "confidence": 0.784,
+      "support": 114,
+      "errors": 24,
+      "lift": 14.1,
+      "conditions": [
+        {"attribute": "thyroid surgery", "operator": "==", "value": "f", "type": "categorical"},
+        {"attribute": "TSH", "operator": ">", "value": 6.0, "type": "continuous"},
+        {"attribute": "TSH", "operator": "<=", "value": 22.0, "type": "continuous"},
+        {"attribute": "T3", "operator": "<=", "value": 2.3, "type": "continuous"},
+        {"attribute": "TT4", "operator": ">", "value": 61.0, "type": "continuous"}
+      ]
+    },
+    {
+      "rule_id": 5,
+      "target_class": "negative",
+      "confidence": 0.999,
+      "support": 2225,
+      "errors": 2,
+      "lift": 1.1,
+      "conditions": [
+        {"attribute": "TSH", "operator": "<=", "value": 6.0, "type": "continuous"}
+      ]
+    },
+    {
+      "rule_id": 6,
+      "target_class": "negative",
+      "confidence": 0.997,
+      "support": 296,
+      "errors": 0,
+      "lift": 1.1,
+      "conditions": [
+        {"attribute": "on thyroxine", "operator": "==", "value": "t", "type": "categorical"},
+        {"attribute": "FTI", "operator": ">", "value": 65.0, "type": "continuous"}
+      ]
+    },
+    {
+      "rule_id": 7,
+      "target_class": "negative",
+      "confidence": 0.996,
+      "support": 240,
+      "errors": 0,
+      "lift": 1.1,
+      "conditions": [
+        {"attribute": "TT4", "operator": ">", "value": 153.0, "type": "continuous"}
+      ]
+    },
+    {
+      "rule_id": 8,
+      "target_class": "negative",
+      "confidence": 0.968,
+      "support": 531,
+      "errors": 16,
+      "lift": 1.1,
+      "conditions": [
+        {"attribute": "TSH", "operator": "<=", "value": 22.0, "type": "continuous"},
+        {"attribute": "T3", "operator": ">", "value": 2.3, "type": "continuous"},
+        {"attribute": "TT4", "operator": ">", "value": 61.0, "type": "continuous"}
+      ]
+    },
+    {
+      "rule_id": 9,
+      "target_class": "negative",
+      "confidence": 0.925,
+      "support": 38,
+      "errors": 2,
+      "lift": 1.0,
+      "conditions": [
+        {"attribute": "thyroid surgery", "operator": "==", "value": "t", "type": "categorical"}
+      ]
+    }
+  ]
+}
